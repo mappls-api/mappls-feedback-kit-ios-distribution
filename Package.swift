@@ -5,7 +5,7 @@ import PackageDescription
 let package = Package(
     name: "MapplsFeedbackKit",
     platforms: [
-        .iOS(.v15)
+        .iOS(.v13)
     ],
     products: [
         .library(
@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MapplsFeedbackKit",
-            url: "https://mmi-api-team.s3.amazonaws.com/mappls-sdk-ios/mappls-feedback-kit/MapplsFeedbackKit.xcframework-2.0.1.zip",
-            checksum: "3e2e7945986bc40293a174ccf389d75252a225f82cfaa3aa0e38c7e0e44a2ff5"
+            url: "https://mmi-api-team.s3.amazonaws.com/mappls-sdk-ios/mappls-feedback-kit/MapplsFeedbackKit.xcframework-3.0.2.zip",
+            checksum: "b7cdd8c9b7d072efe52dfaca45538e98fe753d0dd514be6483d5d73a703cc4b3"
         )
     ]
 )
